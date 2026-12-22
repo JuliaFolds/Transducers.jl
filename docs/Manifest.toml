@@ -364,9 +364,9 @@ uuid = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
 
 [[Libiconv_jll]]
 deps = ["Artifacts", "LazyJLLWrappers", "Libdl"]
-git-tree-sha1 = "7b395350a0ba7cf31fd533af9f59ebc8eb144e08"
+git-tree-sha1 = "a31ee5d986bf94461853b5b06edffa2b3c1ac9a3"
 uuid = "94ce4f54-9a6c-5748-9c1c-f9c7231a4531"
-version = "1.18.1"
+version = "1.18.2"
 
 [[LinearAlgebra]]
 deps = ["Libdl"]
@@ -778,9 +778,9 @@ version = "1.4.6"
 
 [[URIs]]
 deps = ["Serialization"]
-git-tree-sha1 = "d57f83b6c49615f3fb9f5c2412c1916573f53e92"
+git-tree-sha1 = "ee4b889033ad0f46b3f32b0f43dd3609494beaed"
 uuid = "5c2747f8-b7ea-4ff2-ba2e-563bfd36b1d4"
-version = "1.7.4"
+version = "1.8.0"
 
 [[UUIDs]]
 deps = ["Random", "SHA"]
