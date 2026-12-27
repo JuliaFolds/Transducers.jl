@@ -657,9 +657,9 @@ version = "0.1.16-DEV"
 
 [[StaticArrays]]
 deps = ["LinearAlgebra", "PrecompileTools", "Random", "StaticArraysCore", "Statistics"]
-git-tree-sha1 = "e2d2ac3446375f17ddd340b197c2ea9fffbb6daa"
+git-tree-sha1 = "4e12d46deb7ac062b990724f37256e1561e2173d"
 uuid = "90137ffa-7385-5640-81b9-e52037218182"
-version = "1.9.26"
+version = "1.9.27"
 
 [[StaticArraysCore]]
 git-tree-sha1 = "bf7e2d0d9ed9ac2a652fd598c0f784910cc759f2"
