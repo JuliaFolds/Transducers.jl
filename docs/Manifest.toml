@@ -339,9 +339,9 @@ version = "1.3.0"
 
 [[LazyJLLWrappers]]
 deps = ["Artifacts", "Libdl", "Pkg", "Preferences", "TOML"]
-git-tree-sha1 = "4753919f2a12d14862eab9e4e4cfa2ed08af48d3"
+git-tree-sha1 = "1494ac2ac753a4a06751f9b311db4fc8083f82f5"
 uuid = "21706172-204c-4d4f-5420-656854206f44"
-version = "1.2.7"
+version = "1.2.8"
 
 [[LibCURL]]
 deps = ["LibCURL_jll", "MozillaCACerts_jll"]
@@ -475,9 +475,9 @@ uuid = "05823500-19ac-5b8b-9628-191a04bc5112"
 
 [[OpenSSH_jll]]
 deps = ["Artifacts", "JLLWrappers", "Libdl", "OpenSSL_jll", "Zlib_jll"]
-git-tree-sha1 = "ee1c520aabde487eb82ae11815718dadb3214402"
+git-tree-sha1 = "953ed54714b04a7aed2c6d409043e21bf2428d5a"
 uuid = "9bd350c2-7e96-507f-8002-3f2e150b4e1b"
-version = "10.6.2+0"
+version = "10.7.1+0"
 
 [[OpenSSL]]
 deps = ["BitFlags", "Dates", "MozillaCACerts_jll", "NetworkOptions", "OpenSSL_jll", "Sockets"]
