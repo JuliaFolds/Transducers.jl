@@ -664,10 +664,10 @@ uuid = "03a91e81-4c3e-53e1-a0a4-9c0c8f19dd66"
 version = "1.2.3"
 
 [[SplittablesBase]]
-deps = ["Setfield", "Test"]
-git-tree-sha1 = "e08a62abc517eb79667d0a29dc08a3b589516bb5"
+deps = ["Test"]
+git-tree-sha1 = "23b8188d1ffef05d54b38114f6dae54bc1fd4133"
 uuid = "171d559e-b47b-412a-8079-5efa626c420e"
-version = "0.1.15"
+version = "0.1.16"
 
 [[StaticArrays]]
 deps = ["LinearAlgebra", "PrecompileTools", "Random", "StaticArraysCore", "Statistics"]
